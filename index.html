@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apresentação TCC - Ericy Nelson</title>
+    <!-- Tailwind CSS para Estilização -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        /* Transições personalizadas para os slides */
+        .slide {
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
+            transform: translateY(10px);
+            position: absolute;
+            inset: 0;
+        }
+        .slide.active {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+        
+        /* Modo ecrã inteiro */
+        .presentation-container.fullscreen {
+            height: 100vh !important;
+            width: 100vw !important;
+            max-width: 100% !important;
+            border-radius: 0 !important;
+            border: none !important;
+        }
+        
+        /* Indicadores de progresso */
+        .dot {
+            transition: all 0.3s ease;
+        }
+        .dot.active {
+            width: 2rem;
+            background-color: #2563eb; /* blue-600 */
+        }
+    </style>
+</head>
+<body class="bg-slate-100 flex items-center justify-center min-h-screen p-4 font-sans text-slate-900">
+
+    <!-- Container Principal da Apresentação -->
+    <div id="presentation-wrapper" class="presentation-container relative w-full max-w-5xl h-[600px] bg-white rounded-xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col transition-all duration-300">
+        
+        <!-- Cabeçalho / Barra de Navegação -->
+        <div class="flex justify-between items-center p-4 bg-white/90 backdrop-blur-md border-b border-slate-200 z-20 shrink-0">
+            <div class="flex items-center space-x-3">
+                <h2 id="slide-title" class="text-lg font-bold text-slate-700 hidden sm:block">
+                    Projeto de TCC - Ericy Nelson
+                </h2>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <span id="slide-counter" class="text-sm font-medium text-slate-500">
+                    1 / 10
+                </span>
+                <button onclick="toggleFullscreen()" class="p-2 text-slate-400 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors" title="Ecrã Cheio">
+                    <i data-lucide="maximize" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Área de Conteúdo dos Slides -->
+        <div class="flex-1 relative overflow-hidden bg-gradient-to-br from-slate-50 to-slate-100 p-8 md:p-12 z-10" id="slides-container">
+            
+            <!-- Slide 1: Capa -->
+            <div class="slide active flex flex-col items-center justify-center h-full text-center px-8" data-title="Projeto de TCC - Ericy Nelson">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Bras%C3%A3o_da_UFRN.png/1200px-Bras%C3%A3o_da_UFRN.png" 
+                     alt="UFRN" 
+                     class="w-24 h-32 object-contain mb-6 opacity-90 grayscale hover:grayscale-0 transition-all duration-500"
+                     onerror="this.style.display='none'">
+                
+                <h3 class="text-sm md:text-base font-semibold text-blue-800 uppercase tracking-wider mb-2">
+                    Universidade Federal do Rio Grande do Norte (UFRN) <br/> 
+                    Faculdade de Engenharia, Letras e Ciências Sociais do Seridó (FELCS) <br/>
+                    Curso de Engenharia de Produção
+                </h3>
+                
+                <div class="w-24 h-1 bg-blue-600 my-6"></div>
+      
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-800 leading-tight mb-6">
+                    Avaliação da Qualidade em Serviços das Assessorias em Corridas de Rua:
+                    <span class="block text-2xl md:text-3xl font-normal text-slate-600 mt-4">
+                        Uma Aplicação do Modelo Kano na Perspectiva dos Atletas
+                    </span>
+                </h1>
+      
+                <div class="bg-blue-50 p-6 rounded-xl border border-blue-100 shadow-sm w-full max-w-2xl text-left mx-auto">
+                    <p class="text-lg text-slate-800 font-semibold">Discente: Ericy Nelson da Silva</p>
+                    <p class="text-md text-slate-600 mt-2"><strong>Orientador:</strong> Prof. Dr. Philippe Eduardo de Medeiros</p>
+                    <p class="text-md text-slate-600"><strong>Coorientadora:</strong> Profa. Dra. Jessica Maria Damiao de A. Camara</p>
+                </div>
+                
+                <p class="mt-6 text-sm text-slate-400 font-medium tracking-widest">CURRAIS NOVOS • 2026</p>
+            </div>
+
+            <!-- Slide 2: Sumário -->
+            <div class="slide flex items-center justify-center h-full" data-title="Sumário">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-xl shrink-0">1</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">Introdução</h3>
+                            <p class="text-slate-500 mt-1">Contexto, Gap de Pesquisa e Objetivos</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-xl shrink-0">2</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">Fundamentação Teórica</h3>
+                            <p class="text-slate-500 mt-1">Serviços Esportivos e Modelo Kano</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-xl shrink-0">3</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">Metodologia</h3>
+                            <p class="text-slate-500 mt-1">Tipo de Pesquisa, Amostra e Coleta</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-xl shrink-0">4</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">Resultados Esperados</h3>
+                            <p class="text-slate-500 mt-1">Contribuições e Diretrizes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Introdução Contexto -->
+            <div class="slide flex flex-col justify-center h-full" data-title="1. Introdução: Contexto e Problema">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-emerald-50 p-6 rounded-2xl border border-emerald-100">
+                        <h3 class="text-2xl font-bold text-emerald-800 mb-4 flex items-center">
+                            <span class="w-8 h-8 rounded-full bg-emerald-200 flex items-center justify-center mr-3 text-emerald-700 text-sm">1</span>
+                            O Contexto
+                        </h3>
+                        <ul class="space-y-4 text-slate-700 text-lg">
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-6 h-6 text-emerald-500 mr-2 shrink-0 mt-0.5"></i> Crescimento acelerado da corrida de rua no Brasil.</li>
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-6 h-6 text-emerald-500 mr-2 shrink-0 mt-0.5"></i> Perfil do corredor amador exigente: busca por uma <strong>experiência de serviço completa</strong>.</li>
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-6 h-6 text-emerald-500 mr-2 shrink-0 mt-0.5"></i> Proliferação das Assessorias Esportivas e alta concorrência.</li>
+                        </ul>
+                    </div>
+        
+                    <div class="bg-rose-50 p-6 rounded-2xl border border-rose-100">
+                        <h3 class="text-2xl font-bold text-rose-800 mb-4 flex items-center">
+                            <span class="w-8 h-8 rounded-full bg-rose-200 flex items-center justify-center mr-3 text-rose-700 text-sm">2</span>
+                            O Problema (Gap)
+                        </h3>
+                        <ul class="space-y-4 text-slate-700 text-lg">
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-6 h-6 text-rose-500 mr-2 shrink-0 mt-0.5"></i> Medir a qualidade de forma linear mascara a realidade (atributos não têm o mesmo peso).</li>
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-6 h-6 text-rose-500 mr-2 shrink-0 mt-0.5"></i> Falta de literatura empírica em gestão da qualidade para este nicho.</li>
+                        </ul>
+                        <div class="mt-6 p-4 bg-white rounded-xl shadow-sm border border-rose-200 text-rose-900 font-medium italic text-sm">
+                            "Como os atletas amadores percebem e classificam os atributos de qualidade e de que forma impactam a satisfação geral, segundo o Modelo Kano?"
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Introdução Objetivos -->
+            <div class="slide flex flex-col h-full justify-center items-center" data-title="1. Introdução: Proposta do Trabalho">
+                <div class="w-full max-w-4xl space-y-6">
+                    <div class="bg-blue-600 text-white p-8 rounded-2xl shadow-lg relative overflow-hidden">
+                        <i data-lucide="target" class="absolute top-0 right-0 w-48 h-48 opacity-10 transform translate-x-4 -translate-y-4"></i>
+                        <h3 class="text-xl text-blue-200 uppercase tracking-wider font-semibold mb-2">Objetivo Geral</h3>
+                        <p class="text-2xl font-medium leading-relaxed">
+                            Avaliar a qualidade dos serviços prestados por assessorias esportivas sob a ótica dos atletas amadores, aplicando o <strong>Modelo Kano</strong> para identificar como os atributos influenciam a satisfação.
+                        </p>
+                    </div>
+        
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+                        <div class="bg-white border border-slate-200 p-6 rounded-xl shadow-sm text-center">
+                            <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">a</div>
+                            <h4 class="text-lg font-bold text-slate-800 mb-2">Mapear</h4>
+                            <p class="text-slate-600 text-sm">Identificar os principais serviços atualmente oferecidos pelas assessorias.</p>
+                        </div>
+                        <div class="bg-white border border-slate-200 p-6 rounded-xl shadow-sm text-center">
+                            <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">b</div>
+                            <h4 class="text-lg font-bold text-slate-800 mb-2">Classificar</h4>
+                            <p class="text-slate-600 text-sm">Aplicar instrumento quantitativo para enquadrar atributos nas categorias de Kano.</p>
+                        </div>
+                        <div class="bg-white border border-slate-200 p-6 rounded-xl shadow-sm text-center">
+                            <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">c</div>
+                            <h4 class="text-lg font-bold text-slate-800 mb-2">Direcionar</h4>
+                            <p class="text-slate-600 text-sm">Desenvolver diretrizes gerenciais para otimização de recursos e retenção.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Teoria Serviços -->
+            <div class="slide flex flex-col justify-center h-full" data-title="2. Fundamentação Teórica">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center h-full">
+                    <div>
+                        <h3 class="text-3xl font-bold text-slate-800 mb-6">A Complexidade dos Serviços</h3>
+                        <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+                            Assessorias não entregam produtos tangíveis, mas um serviço complexo, focado em acolhimento social, status e suporte técnico.
+                        </p>
+                        
+                        <div class="space-y-4">
+                            <div class="bg-slate-50 p-4 border-l-4 border-blue-500 rounded-r-lg">
+                                <h4 class="font-bold text-slate-800">Paradigma IHIP</h4>
+                                <p class="text-slate-600 text-sm">Serviços são: Intangíveis, Heterogêneos (variáveis), Inseparáveis e Perecíveis.</p>
+                            </div>
+                            <div class="bg-slate-50 p-4 border-l-4 border-indigo-500 rounded-r-lg">
+                                <h4 class="font-bold text-slate-800">Modelo dos Gaps</h4>
+                                <p class="text-slate-600 text-sm">A qualidade é a lacuna entre a <strong>expectativa</strong> do cliente e a <strong>percepção</strong> do serviço.</p>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-center items-center text-center">
+                        <h3 class="text-xl font-bold text-slate-800 mb-6">O Desafio da Retenção (Churn)</h3>
+                        <i data-lucide="users" class="w-16 h-16 text-indigo-500 mb-4"></i>
+                        <p class="text-slate-600 font-medium">
+                            Em serviços de lazer, a qualidade percebida é o <strong>antecedente direto</strong> da lealdade. É vital evitar a evasão de alunos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Teoria Kano -->
+            <div class="slide flex flex-col justify-center h-full" data-title="2. Fundamentação: O Modelo Kano">
+                <p class="text-xl text-center text-slate-600 mb-8 max-w-3xl mx-auto">
+                    Visão bidimensional (Noriaki Kano, 1984): A relação entre o atendimento de um requisito e a satisfação do cliente <strong>não é simétrica</strong>.
+                </p>
+      
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-red-50 p-5 rounded-xl border border-red-200 shadow-sm relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-2 h-full bg-red-500"></div>
+                        <h4 class="font-bold text-red-800 text-lg mb-2">Obrigatórios</h4>
+                        <p class="text-sm text-slate-700">A ausência gera extrema insatisfação. A presença é o "básico".<br/><span class="text-red-600 mt-2 block font-medium">Ex: Planilha no prazo.</span></p>
+                    </div>
+        
+                    <div class="bg-blue-50 p-5 rounded-xl border border-blue-200 shadow-sm relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-2 h-full bg-blue-500"></div>
+                        <h4 class="font-bold text-blue-800 text-lg mb-2">Unidimensionais</h4>
+                        <p class="text-sm text-slate-700">Satisfação proporcional ao desempenho. Quanto melhor, mais feliz.<br/><span class="text-blue-600 mt-2 block font-medium">Ex: Rapidez no WhatsApp.</span></p>
+                    </div>
+        
+                    <div class="bg-green-50 p-5 rounded-xl border border-green-200 shadow-sm relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-2 h-full bg-green-500"></div>
+                        <h4 class="font-bold text-green-800 text-lg mb-2">Atrativos</h4>
+                        <p class="text-sm text-slate-700">O cliente não espera. Causa encantamento e diferencial competitivo.<br/><span class="text-green-600 mt-2 block font-medium">Ex: Massagem pós-treino.</span></p>
+                    </div>
+        
+                    <div class="bg-gray-100 p-5 rounded-xl border border-gray-300 shadow-sm mt-2 md:col-start-1">
+                        <h4 class="font-bold text-gray-700 text-lg mb-1">Neutros</h4>
+                        <p class="text-sm text-gray-600">Presença ou ausência não altera a satisfação.</p>
+                    </div>
+        
+                    <div class="bg-orange-50 p-5 rounded-xl border border-orange-200 shadow-sm mt-2 md:col-start-3">
+                        <h4 class="font-bold text-orange-800 text-lg mb-1">Reversos</h4>
+                        <p class="text-sm text-orange-700">A sua presença causa insatisfação ao invés de agradar.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Metodologia 1 -->
+            <div class="slide flex flex-col justify-center h-full" data-title="3. Procedimentos Metodológicos">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-2xl border-l-4 border-blue-600 shadow-sm">
+                            <h4 class="text-sm font-bold text-blue-600 uppercase tracking-wider mb-1">Natureza da Pesquisa</h4>
+                            <p class="text-xl font-bold text-slate-800">Aplicada, Descritiva e Quantitativa</p>
+                            <p class="text-slate-600 mt-2">Delineada através de levantamento de dados (<i>survey</i>).</p>
+                        </div>
+            
+                        <div class="bg-white p-6 rounded-2xl border-l-4 border-indigo-600 shadow-sm">
+                            <h4 class="text-sm font-bold text-indigo-600 uppercase tracking-wider mb-1">Público-Alvo</h4>
+                            <p class="text-xl font-bold text-slate-800 flex items-center"><i data-lucide="users" class="w-6 h-6 mr-2"></i> Atletas Amadores</p>
+                            <ul class="text-slate-600 mt-2 list-disc ml-5 space-y-1 text-sm">
+                                <li>Maiores de 18 anos.</li>
+                                <li>Ativos em assessorias há pelo menos 3 meses.</li>
+                            </ul>
+                        </div>
+                    </div>
+        
+                    <div class="bg-slate-800 text-white p-8 rounded-3xl flex flex-col justify-center relative overflow-hidden">
+                        <i data-lucide="users" class="absolute -bottom-10 -right-10 w-64 h-64 opacity-20"></i>
+                        <h3 class="text-2xl font-bold mb-4 z-10">Amostragem</h3>
+                        <ul class="space-y-4 z-10 text-lg text-slate-300">
+                            <li class="flex items-center"><i data-lucide="chevron-right" class="text-blue-400 mr-2 shrink-0"></i> Não probabilística (conveniência).</li>
+                            <li class="flex items-center"><i data-lucide="chevron-right" class="text-blue-400 mr-2 shrink-0"></i> Técnica "Bola de Neve" (redes sociais).</li>
+                            <li class="flex items-center mt-6 pt-4 border-t border-slate-700">
+                                <i data-lucide="target" class="text-emerald-400 w-8 h-8 mr-3 shrink-0"></i> 
+                                <span class="text-white font-bold text-xl">Meta: 150 a 200 respostas válidas</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Metodologia 2 -->
+            <div class="slide flex flex-col justify-center h-full" data-title="3. Coleta e Análise de Dados">
+                <div class="flex flex-col md:flex-row gap-6 mb-8">
+                    <div class="flex-1 bg-white p-6 border border-slate-200 rounded-xl shadow-sm">
+                        <h3 class="text-lg font-bold text-slate-800 mb-4 border-b pb-2">Questionário (Google Forms)</h3>
+                        <ul class="space-y-3 text-slate-600 text-sm">
+                            <li><strong>1. Perfil:</strong> Sociodemográfico e esportivo.</li>
+                            <li><strong>2. Mapeamento:</strong> 10 a 15 atributos (tendas, água).</li>
+                            <li><strong>3. Kano:</strong> 2 perguntas para cada atributo.</li>
+                        </ul>
+                    </div>
+        
+                    <div class="flex-1 bg-blue-50 p-6 border border-blue-200 rounded-xl shadow-sm">
+                        <h3 class="text-lg font-bold text-blue-900 mb-4 border-b border-blue-200 pb-2">Lógica de Kano</h3>
+                        <div class="space-y-3">
+                            <p class="text-sm bg-white p-3 rounded shadow-sm"><strong>Funcional:</strong> "Como se sentiria se oferecesse?"</p>
+                            <p class="text-sm bg-white p-3 rounded shadow-sm"><strong>Disfuncional:</strong> "Como se sentiria se NÃO oferecesse?"</p>
+                        </div>
+                    </div>
+                </div>
+      
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-200">
+                    <h3 class="text-lg font-bold text-slate-800 mb-3 flex items-center">
+                        <i data-lucide="bar-chart-2" class="w-5 h-5 mr-2 text-indigo-600"></i> Análise de Dados
+                    </h3>
+                    <p class="text-slate-600 text-sm md:text-base">
+                        O cruzamento gerará a classificação na <strong>Matriz de Kano</strong>. Depois, serão calculados:<br/>
+                        <span class="inline-block mt-3 font-semibold text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full text-sm mr-2">Coeficiente de Satisfação (CS)</span>
+                        <span class="inline-block mt-3 font-semibold text-rose-700 bg-rose-100 px-3 py-1 rounded-full text-sm">Coeficiente de Insatisfação (CI)</span>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Slide 9: Resultados Esperados -->
+            <div class="slide flex flex-col justify-center h-full" data-title="4. Resultados Esperados">
+                <p class="text-xl text-center text-slate-700 mb-10 max-w-4xl mx-auto font-medium">
+                    Diagnóstico baseado em dados reais, permitindo que gestores de assessorias <strong>parem de "adivinhar"</strong> o que o aluno deseja.
+                </p>
+      
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white flex flex-col items-center text-center p-8 rounded-2xl border border-slate-100 shadow-lg transition-transform hover:-translate-y-1">
+                        <div class="w-16 h-16 bg-red-100 text-red-600 rounded-full flex items-center justify-center mb-4">
+                            <i data-lucide="target" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">Classificação Real</h3>
+                        <p class="text-slate-600 text-sm">Validar treinos como <em>Obrigatórios</em> e identificar as comodidades que são <em>Atrativos</em>.</p>
+                    </div>
+        
+                    <div class="bg-white flex flex-col items-center text-center p-8 rounded-2xl border border-slate-100 shadow-lg transition-transform hover:-translate-y-1 border-b-4 border-b-blue-500">
+                        <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mb-4">
+                            <i data-lucide="bar-chart-2" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">Otimização de Custos</h3>
+                        <p class="text-slate-600 text-sm">Cortar investimentos em atributos <em>Neutros</em>, focando recursos onde há retorno real.</p>
+                    </div>
+        
+                    <div class="bg-white flex flex-col items-center text-center p-8 rounded-2xl border border-slate-100 shadow-lg transition-transform hover:-translate-y-1">
+                        <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mb-4">
+                            <i data-lucide="award" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">Guia Gerencial</h3>
+                        <p class="text-slate-600 text-sm">Diretrizes de retenção para Profissionais de Educação Física empreendedores.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: Encerramento -->
+            <div class="slide flex flex-col items-center justify-center h-full text-center space-y-6" data-title="Obrigado">
+                <div class="w-24 h-24 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mb-4">
+                    <i data-lucide="trending-up" class="w-12 h-12"></i>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold text-slate-800">Muito Obrigado!</h1>
+                <p class="text-xl text-slate-600 max-w-2xl mx-auto">
+                    "A qualidade do serviço é a base para a excelência empresarial e a promoção da saúde pela corrida."
+                </p>
+                
+                <div class="mt-12 bg-white px-8 py-4 rounded-full border border-slate-200 shadow-sm">
+                    <p class="text-lg font-bold text-slate-800">Ericy Nelson da Silva</p>
+                    <p class="text-sm text-slate-500">Projeto de TCC - Eng. de Produção | UFRN</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Controlos no Rodapé -->
+        <div class="flex justify-between items-center p-4 bg-white border-t border-slate-200 shrink-0 z-20">
+            <button id="btn-prev" onclick="prevSlide()" class="flex items-center px-4 py-2 rounded-lg font-medium transition-colors text-slate-700 hover:bg-slate-100 hover:text-blue-600 disabled:text-slate-300 disabled:cursor-not-allowed disabled:hover:bg-transparent" disabled>
+                <i data-lucide="chevron-left" class="w-5 h-5 mr-1"></i> Anterior
+            </button>
+
+            <!-- Pontos Indicadores (Dots) -->
+            <div class="flex space-x-2" id="dots-container">
+                <!-- Injetados por Javascript -->
+            </div>
+
+            <button id="btn-next" onclick="nextSlide()" class="flex items-center px-4 py-2 rounded-lg font-medium transition-colors text-white bg-blue-600 hover:bg-blue-700 shadow-sm disabled:bg-slate-300 disabled:cursor-not-allowed disabled:shadow-none">
+                Próximo <i data-lucide="chevron-right" class="w-5 h-5 ml-1"></i>
+            </button>
+        </div>
+
+    </div>
+
+    <!-- Script de Controlo da Apresentação -->
+    <script>
+        // Inicializar os ícones do Lucide
+        lucide.createIcons();
+
+        // Variáveis Principais
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+        
+        const btnPrev = document.getElementById('btn-prev');
+        const btnNext = document.getElementById('btn-next');
+        const slideTitle = document.getElementById('slide-title');
+        const slideCounter = document.getElementById('slide-counter');
+        const dotsContainer = document.getElementById('dots-container');
+
+        // Construir os indicadores (dots) no rodapé
+        for (let i = 0; i < totalSlides; i++) {
+            const dot = document.createElement('button');
+            dot.className = `dot h-2 rounded-full bg-slate-300 hover:bg-slate-400 ${i === 0 ? 'active' : 'w-2'}`;
+            dot.setAttribute('aria-label', `Ir para o slide ${i + 1}`);
+            dot.onclick = () => goToSlide(i);
+            dotsContainer.appendChild(dot);
+        }
+        const dots = document.querySelectorAll('.dot');
+
+        // Lógica de Atualização da Interface
+        function updatePresentation() {
+            // Atualizar visibilidade dos slides
+            slides.forEach((slide, index) => {
+                if (index === currentSlide) {
+                    slide.classList.add('active');
+                } else {
+                    slide.classList.remove('active');
+                }
+            });
+
+            // Atualizar os botões
+            btnPrev.disabled = currentSlide === 0;
+            btnNext.disabled = currentSlide === totalSlides - 1;
+
+            // Atualizar o título superior
+            const title = slides[currentSlide].getAttribute('data-title');
+            if (title) slideTitle.innerText = title;
+
+            // Atualizar o contador
+            slideCounter.innerText = `${currentSlide + 1} / ${totalSlides}`;
+
+            // Atualizar os dots
+            dots.forEach((dot, index) => {
+                if (index === currentSlide) {
+                    dot.classList.add('active');
+                    dot.classList.remove('w-2');
+                } else {
+                    dot.classList.remove('active');
+                    dot.classList.add('w-2');
+                }
+            });
+        }
+
+        // Funções de Navegação
+        function nextSlide() {
+            if (currentSlide < totalSlides - 1) {
+                currentSlide++;
+                updatePresentation();
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 0) {
+                currentSlide--;
+                updatePresentation();
+            }
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            updatePresentation();
+        }
+
+        // Modo Ecrã Inteiro (Fullscreen)
+        function toggleFullscreen() {
+            const container = document.getElementById('presentation-wrapper');
+            if (!document.fullscreenElement) {
+                container.requestFullscreen().catch(err => {
+                    console.error(`Erro ao ativar modo ecrã inteiro: ${err.message}`);
+                });
+                container.classList.add('fullscreen');
+            } else {
+                document.exitFullscreen();
+                container.classList.remove('fullscreen');
+            }
+        }
+
+        // Lidar com saída do ecrã inteiro por ESC
+        document.addEventListener('fullscreenchange', () => {
+            const container = document.getElementById('presentation-wrapper');
+            if (!document.fullscreenElement) {
+                container.classList.remove('fullscreen');
+            }
+        });
+
+        // Navegação por Teclado
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === ' ') {
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                prevSlide();
+            }
+        });
+
+        // Inicialização
+        updatePresentation();
+
+    </script>
+</body>
+</html>
