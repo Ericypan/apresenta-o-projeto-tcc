@@ -46,7 +46,6 @@
 </head>
 <body class="bg-slate-100 flex items-center justify-center min-h-screen p-4 font-sans text-slate-900">
 
-    <!-- Container Principal da Apresentação -->
     <div id="presentation-wrapper" class="presentation-container relative w-full max-w-5xl h-[600px] bg-white rounded-xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col transition-all duration-300">
         
         <!-- Cabeçalho / Barra de Navegação -->
@@ -70,7 +69,6 @@
         <!-- Área de Conteúdo dos Slides -->
         <div class="flex-1 relative overflow-hidden bg-gradient-to-br from-slate-50 to-slate-100 p-8 md:p-12 z-10" id="slides-container">
             
-            <!-- Slide 1: Capa -->
             <div class="slide active flex flex-col items-center justify-center h-full text-center px-8" data-title="Projeto de TCC - Ericy Nelson">
                 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Bras%C3%A3o_da_UFRN.png/1200px-Bras%C3%A3o_da_UFRN.png" 
                      alt="UFRN" 
@@ -85,10 +83,10 @@
                 
                 <div class="w-24 h-1 bg-blue-600 my-6"></div>
       
-                <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-800 leading-tight mb-6">
-                    Avaliação da Qualidade em Serviços das Assessorias em Corridas de Rua:
-                    <span class="block text-2xl md:text-3xl font-normal text-slate-600 mt-4">
-                        Uma Aplicação do Modelo Kano na Perspectiva dos Atletas
+                <h1 class="text-2xl md:text-3xl lg:text-4xl font-bold text-slate-800 leading-tight mb-6">
+                    Avaliação da Qualidade em Serviços de Assessorias em Corridas de Rua:
+                    <span class="block text-xl md:text-2xl font-normal text-slate-600 mt-2">
+                        Uma Aplicação do Modelo Kano na Perspectiva dos Atletas na Região do Seridó
                     </span>
                 </h1>
       
@@ -101,7 +99,6 @@
                 <p class="mt-6 text-sm text-slate-400 font-medium tracking-widest">CURRAIS NOVOS • 2026</p>
             </div>
 
-            <!-- Slide 2: Sumário Atualizado -->
             <div class="slide flex items-center justify-center h-full" data-title="Sumário">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 w-full max-w-4xl">
                     <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex items-center space-x-4">
@@ -111,67 +108,63 @@
                             <p class="text-slate-500 text-sm mt-0.5">Contexto, Gap e Objetivos</p>
                         </div>
                     </div>
-                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex items-center space-x-4">
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex items-center space-x-4 border-l-4 border-l-blue-500">
                         <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-lg shrink-0">2</div>
                         <div>
                             <h3 class="text-lg font-bold text-slate-800">Fundamentação Teórica</h3>
-                            <p class="text-slate-500 text-sm mt-0.5">Serviços Esportivos e Modelo Kano</p>
+                            <p class="text-slate-500 text-sm mt-0.5">Dinâmica dos Serviços e Modelo Kano</p>
                         </div>
                     </div>
-                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex items-center space-x-4">
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex items-center space-x-4 border-l-4 border-l-indigo-500">
                         <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-lg shrink-0">3</div>
                         <div>
                             <h3 class="text-lg font-bold text-slate-800">Metodologia</h3>
-                            <p class="text-slate-500 text-sm mt-0.5">Tipo de Pesquisa, Amostra e Coleta</p>
+                            <p class="text-slate-500 text-sm mt-0.5">Amostragem (Seridó) e Coleta de Dados</p>
                         </div>
                     </div>
-                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex items-center space-x-4">
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex items-center space-x-4 border-l-4 border-l-emerald-500">
                         <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-lg shrink-0">4</div>
                         <div>
-                            <h3 class="text-lg font-bold text-slate-800">Resultados Esperados</h3>
-                            <p class="text-slate-500 text-sm mt-0.5">Contribuições e Diretrizes</p>
+                            <h3 class="text-lg font-bold text-slate-800">Cálculo de Coeficientes</h3>
+                            <p class="text-slate-500 text-sm mt-0.5">Equações de Satisfação (CS e CI)</p>
                         </div>
                     </div>
-                    <!-- Novos itens do Sumário -->
                     <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex items-center space-x-4">
                         <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-lg shrink-0">5</div>
                         <div>
-                            <h3 class="text-lg font-bold text-slate-800">Cronograma</h3>
-                            <p class="text-slate-500 text-sm mt-0.5">Etapas e prazos de execução</p>
+                            <h3 class="text-lg font-bold text-slate-800">Resultados e Cronograma</h3>
+                            <p class="text-slate-500 text-sm mt-0.5">Expectativas e Prazos</p>
                         </div>
                     </div>
                     <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex items-center space-x-4">
                         <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-lg shrink-0">6</div>
                         <div>
                             <h3 class="text-lg font-bold text-slate-800">Referências</h3>
-                            <p class="text-slate-500 text-sm mt-0.5">Base bibliográfica do projeto</p>
+                            <p class="text-slate-500 text-sm mt-0.5">Base bibliográfica principal</p>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Slide 3: Introdução Contexto -->
             <div class="slide flex flex-col justify-center h-full" data-title="1. Introdução: Contexto e Problema">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <div class="bg-emerald-50 p-6 rounded-2xl border border-emerald-100">
+                    <div class="bg-emerald-50 p-6 rounded-2xl border border-emerald-100 relative">
                         <h3 class="text-2xl font-bold text-emerald-800 mb-4 flex items-center">
-                            <span class="w-8 h-8 rounded-full bg-emerald-200 flex items-center justify-center mr-3 text-emerald-700 text-sm">1</span>
-                            O Contexto
+                            <span class="w-8 h-8 rounded-full bg-emerald-200 flex items-center justify-center mr-3 text-emerald-700 text-sm">1</span> O Contexto
                         </h3>
-                        <ul class="space-y-4 text-slate-700 text-lg">
-                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-6 h-6 text-emerald-500 mr-2 shrink-0 mt-0.5"></i> Crescimento acelerado da corrida de rua no Brasil.</li>
-                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-6 h-6 text-emerald-500 mr-2 shrink-0 mt-0.5"></i> Perfil do corredor amador exigente: busca por uma <strong>experiência de serviço completa</strong>.</li>
+                        <ul class="space-y-4 text-slate-700 text-lg mb-6">
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-6 h-6 text-emerald-500 mr-2 shrink-0 mt-0.5"></i> Crescimento acelerado da corrida de rua no Brasil (Puccinelli et al., 2021).</li>
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-6 h-6 text-emerald-500 mr-2 shrink-0 mt-0.5"></i> Perfil exigente: busca por uma <strong>experiência de serviço completa</strong> e socialização.</li>
                             <li class="flex items-start"><i data-lucide="chevron-right" class="w-6 h-6 text-emerald-500 mr-2 shrink-0 mt-0.5"></i> Proliferação das Assessorias Esportivas e alta concorrência.</li>
                         </ul>
                     </div>
         
                     <div class="bg-rose-50 p-6 rounded-2xl border border-rose-100">
                         <h3 class="text-2xl font-bold text-rose-800 mb-4 flex items-center">
-                            <span class="w-8 h-8 rounded-full bg-rose-200 flex items-center justify-center mr-3 text-rose-700 text-sm">2</span>
-                            O Problema (Gap)
+                            <span class="w-8 h-8 rounded-full bg-rose-200 flex items-center justify-center mr-3 text-rose-700 text-sm">2</span> O Problema (Gap)
                         </h3>
                         <ul class="space-y-4 text-slate-700 text-lg">
-                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-6 h-6 text-rose-500 mr-2 shrink-0 mt-0.5"></i> Medir a qualidade de forma linear mascara a realidade (atributos não têm o mesmo peso).</li>
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="w-6 h-6 text-rose-500 mr-2 shrink-0 mt-0.5"></i> Medir qualidade de forma linear mascara a realidade (atributos têm pesos diferentes).</li>
                             <li class="flex items-start"><i data-lucide="chevron-right" class="w-6 h-6 text-rose-500 mr-2 shrink-0 mt-0.5"></i> Falta de literatura empírica em gestão da qualidade para este nicho.</li>
                         </ul>
                         <div class="mt-6 p-4 bg-white rounded-xl shadow-sm border border-rose-200 text-rose-900 font-medium italic text-sm">
@@ -181,7 +174,6 @@
                 </div>
             </div>
 
-            <!-- Slide 4: Introdução Objetivos -->
             <div class="slide flex flex-col h-full justify-center items-center" data-title="1. Introdução: Proposta do Trabalho">
                 <div class="w-full max-w-4xl space-y-6">
                     <div class="bg-blue-600 text-white p-8 rounded-2xl shadow-lg relative overflow-hidden">
@@ -196,23 +188,22 @@
                         <div class="bg-white border border-slate-200 p-6 rounded-xl shadow-sm text-center">
                             <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">a</div>
                             <h4 class="text-lg font-bold text-slate-800 mb-2">Mapear</h4>
-                            <p class="text-slate-600 text-sm">Identificar os principais serviços atualmente oferecidos pelas assessorias.</p>
+                            <p class="text-slate-600 text-sm">Identificar os principais serviços oferecidos pelas assessorias.</p>
                         </div>
                         <div class="bg-white border border-slate-200 p-6 rounded-xl shadow-sm text-center">
                             <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">b</div>
                             <h4 class="text-lg font-bold text-slate-800 mb-2">Classificar</h4>
-                            <p class="text-slate-600 text-sm">Aplicar instrumento quantitativo para enquadrar atributos nas categorias de Kano.</p>
+                            <p class="text-slate-600 text-sm">Aplicar instrumento quantitativo para enquadrar atributos de Kano.</p>
                         </div>
                         <div class="bg-white border border-slate-200 p-6 rounded-xl shadow-sm text-center">
                             <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">c</div>
                             <h4 class="text-lg font-bold text-slate-800 mb-2">Direcionar</h4>
-                            <p class="text-slate-600 text-sm">Desenvolver diretrizes gerenciais para otimização de recursos e retenção.</p>
+                            <p class="text-slate-600 text-sm">Desenvolver diretrizes gerenciais para retenção de alunos.</p>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Slide 5: Fundamentação - A Corrida de Rua (NOVO) -->
             <div class="slide flex flex-col justify-center h-full" data-title="2. Fundamentação: A Corrida e as Assessorias">
                 <h3 class="text-3xl font-bold text-slate-800 mb-8 border-b-2 border-blue-500 pb-2 inline-block">O Fenômeno da Corrida de Rua</h3>
                 
@@ -220,30 +211,29 @@
                     <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm relative hover:shadow-md transition-shadow">
                         <div class="absolute -top-4 -left-4 w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center shadow-sm"><i data-lucide="activity" class="text-blue-600 w-5 h-5"></i></div>
                         <h4 class="text-xl font-bold text-slate-800 mb-3 mt-2">Expansão e Motivações</h4>
-                        <p class="text-slate-600 text-sm md:text-base mb-6 leading-relaxed">Houve uma revalorização das atividades outdoor, especialmente no pós-pandemia. A corrida de rua é impulsionada pela busca de <strong>qualidade de vida, socialização e contenção do estresse mental</strong>.</p>
+                        <p class="text-slate-600 text-sm md:text-base mb-6 leading-relaxed">A corrida é impulsionada pela busca de <strong>qualidade de vida</strong> e contenção do estresse (Puccinelli et al., 2021). Embora a saúde seja o início, o que mantém o atleta é a <strong>socialização e a diversão</strong>.</p>
                         <div class="mt-auto">
-                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1.5 rounded-md border border-slate-200"><i data-lucide="book-open" class="w-3 h-3 inline mr-1"></i>Puccinelli et al. (2021); Albuquerque et al. (2018)</span>
+                            <span class="text-[11px] font-semibold text-slate-500 bg-slate-100 px-3 py-1.5 rounded-md border border-slate-200">Refs: Albuquerque et al. (2018); Barros Filho et al. (2022)</span>
                         </div>
                     </div>
 
                     <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm relative hover:shadow-md transition-shadow">
                         <div class="absolute -top-4 -left-4 w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center shadow-sm"><i data-lucide="users" class="text-indigo-600 w-5 h-5"></i></div>
                         <h4 class="text-xl font-bold text-slate-800 mb-3 mt-2">O Papel das Assessorias</h4>
-                        <p class="text-slate-600 text-sm md:text-base mb-6 leading-relaxed">Atuam como mediadoras essenciais. O corredor atual é exigente e busca um <strong>pacote integrado</strong>: acolhimento social (tendas), <em>status</em> (marcas), comodidade e suporte técnico especializado.</p>
+                        <p class="text-slate-600 text-sm md:text-base mb-6 leading-relaxed">Atuam como mediadoras essenciais. O corredor atual é exigente e busca um <strong>pacote integrado</strong>: acolhimento social (tendas), <em>status</em>, comodidade e suporte técnico especializado, forçando a diversificação.</p>
                         <div class="mt-auto">
-                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1.5 rounded-md border border-slate-200"><i data-lucide="book-open" class="w-3 h-3 inline mr-1"></i>Benetti et al. (2018)</span>
+                            <span class="text-[11px] font-semibold text-slate-500 bg-slate-100 px-3 py-1.5 rounded-md border border-slate-200">Ref: Benetti et al. (2018)</span>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Slide 6: Teoria Serviços (ATUALIZADO E APROFUNDADO) -->
             <div class="slide flex flex-col justify-center h-full" data-title="2. Fundamentação: Serviços e Qualidade">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center h-full">
                     <div>
                         <h3 class="text-3xl font-bold text-slate-800 mb-4">A Complexidade dos Serviços</h3>
                         <p class="text-sm text-slate-600 mb-6 leading-relaxed">
-                            A entrega de valor numa assessoria desportiva não é um produto tangível, mas um serviço subjetivo, avaliado através de múltiplas óticas teóricas:
+                            Uma assessoria não vende um produto físico, mas presta um serviço subjetivo, avaliado através de múltiplas óticas teóricas:
                         </p>
                         
                         <div class="space-y-3">
@@ -253,135 +243,86 @@
                             </div>
                             <div class="bg-slate-50 p-4 border-l-4 border-indigo-500 rounded-r-lg">
                                 <h4 class="font-bold text-slate-800 text-sm flex justify-between items-center">Dimensões da Qualidade <span class="text-[10px] text-indigo-600 font-bold bg-indigo-100 px-2 py-0.5 rounded">Grönroos (1984)</span></h4>
-                                <p class="text-slate-600 text-xs mt-1">Divide-se em Qualidade <strong>Técnica</strong> (o que o aluno recebe) e <strong>Funcional</strong> (como o aluno recebe).</p>
+                                <p class="text-slate-600 text-xs mt-1">Divide-se em Qualidade <strong>Técnica</strong> (o que se recebe) e <strong>Funcional</strong> (como se recebe).</p>
                             </div>
                             <div class="bg-slate-50 p-4 border-l-4 border-emerald-500 rounded-r-lg">
                                 <h4 class="font-bold text-slate-800 text-sm flex justify-between items-center">Modelo dos Gaps <span class="text-[10px] text-emerald-600 font-bold bg-emerald-100 px-2 py-0.5 rounded">Parasuraman et al. (1985)</span></h4>
-                                <p class="text-slate-600 text-xs mt-1">A qualidade reside na lacuna matemática entre a <strong>expectativa</strong> prévia e a <strong>percepção</strong> do real desempenho.</p>
+                                <p class="text-slate-600 text-xs mt-1">A qualidade é a lacuna entre a <strong>expectativa</strong> prévia e a <strong>percepção</strong> do real desempenho.</p>
                             </div>
                         </div>
                     </div>
         
                     <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-center items-center text-center">
-                        <h3 class="text-xl font-bold text-slate-800 mb-6">O Desafio da Retenção (Churn)</h3>
+                        <h3 class="text-xl font-bold text-slate-800 mb-6">O Desafio da Retenção</h3>
                         <div class="w-20 h-20 bg-indigo-50 rounded-full flex items-center justify-center mb-6">
                             <i data-lucide="user-check" class="w-10 h-10 text-indigo-600"></i>
                         </div>
                         <p class="text-slate-600 font-medium text-sm leading-relaxed">
-                            Em serviços de lazer e esportes, a qualidade percebida é o antecedente direto e o motor principal para a <strong>lealdade</strong> e intenções futuras do cliente.
+                            Em esportes, a qualidade percebida é o antecedente direto e o motor principal para a <strong>lealdade</strong> do cliente. Calcular apenas "médias" esconde o peso real de cada serviço.
                         </p>
                         <div class="mt-6 border-t border-slate-100 pt-4 w-full">
-                            <span class="text-xs font-semibold text-slate-400 bg-slate-50 px-3 py-1.5 rounded-full border border-slate-200">Ref: Murray & Howat (2002)</span>
+                            <span class="text-[11px] font-semibold text-slate-400 bg-slate-50 px-3 py-1.5 rounded-full border border-slate-200">Ref: Murray & Howat (2002)</span>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Slide 7: Teoria Kano (ATUALIZADO) -->
             <div class="slide flex flex-col justify-center h-full" data-title="2. Fundamentação: O Modelo Kano">
                 <div class="text-center mb-8">
                     <h3 class="text-3xl font-bold text-slate-800 mb-2">A Bidimensionalidade da Qualidade</h3>
                     <p class="text-lg text-slate-600 max-w-3xl mx-auto">
-                        O modelo rompe a visão linear tradicional: a relação entre o atendimento de um requisito e a satisfação do cliente <strong>não é simétrica nem proporcional</strong>.
+                        O modelo rompe a visão linear: a relação entre o atendimento de um requisito e a satisfação do cliente <strong>não é simétrica nem proporcional</strong>.
                     </p>
-                    <span class="inline-block mt-3 text-xs font-semibold text-slate-500 bg-white px-3 py-1 rounded-full shadow-sm border border-slate-200">Referência base: Kano et al. (1984)</span>
+                    <span class="inline-block mt-3 text-xs font-semibold text-slate-500 bg-white px-3 py-1 rounded-full shadow-sm border border-slate-200">Referência: Kano et al. (1984)</span>
                 </div>
       
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                     <div class="bg-red-50 p-5 rounded-xl border border-red-200 shadow-sm relative overflow-hidden">
                         <div class="absolute top-0 right-0 w-2 h-full bg-red-500"></div>
-                        <h4 class="font-bold text-red-800 text-lg mb-2">Obrigatórios</h4>
-                        <p class="text-xs md:text-sm text-slate-700">A ausência gera extrema insatisfação. A presença é o "básico".<br/><span class="text-red-600 mt-2 block font-medium">Ex: Planilha entregue no prazo.</span></p>
+                        <h4 class="font-bold text-red-800 text-lg mb-2">Obrigatórios (Must-be)</h4>
+                        <p class="text-xs md:text-sm text-slate-700">Sua falha gera insatisfação extrema. Presença é o "básico".<br/><span class="text-red-600 mt-2 block font-medium">Ex: Planilha no prazo.</span></p>
                     </div>
         
                     <div class="bg-blue-50 p-5 rounded-xl border border-blue-200 shadow-sm relative overflow-hidden">
                         <div class="absolute top-0 right-0 w-2 h-full bg-blue-500"></div>
                         <h4 class="font-bold text-blue-800 text-lg mb-2">Unidimensionais</h4>
-                        <p class="text-xs md:text-sm text-slate-700">Satisfação proporcional ao desempenho. Quanto melhor, mais feliz.<br/><span class="text-blue-600 mt-2 block font-medium">Ex: Rapidez na resposta do WhatsApp.</span></p>
+                        <p class="text-xs md:text-sm text-slate-700">Satisfação proporcional ao desempenho.<br/><span class="text-blue-600 mt-2 block font-medium">Ex: Rapidez no WhatsApp.</span></p>
                     </div>
         
                     <div class="bg-green-50 p-5 rounded-xl border border-green-200 shadow-sm relative overflow-hidden">
                         <div class="absolute top-0 right-0 w-2 h-full bg-green-500"></div>
-                        <h4 class="font-bold text-green-800 text-lg mb-2">Atrativos</h4>
-                        <p class="text-xs md:text-sm text-slate-700">O cliente não espera. Causa encantamento e grande diferencial competitivo.<br/><span class="text-green-600 mt-2 block font-medium">Ex: Massagem gratuita pós-treino longo.</span></p>
+                        <h4 class="font-bold text-green-800 text-lg mb-2">Atrativos (Attractive)</h4>
+                        <p class="text-xs md:text-sm text-slate-700">O cliente não espera. Causa forte impacto e diferencial.<br/><span class="text-green-600 mt-2 block font-medium">Ex: Massagem pós-treino.</span></p>
                     </div>
         
                     <div class="bg-gray-100 p-5 rounded-xl border border-gray-300 shadow-sm mt-2 md:col-start-1">
-                        <h4 class="font-bold text-gray-700 text-lg mb-1">Neutros</h4>
-                        <p class="text-xs md:text-sm text-gray-600">Presença ou ausência não altera a satisfação. Alertas para desperdício financeiro.</p>
+                        <h4 class="font-bold text-gray-700 text-lg mb-1">Neutros (Indifferent)</h4>
+                        <p class="text-xs md:text-sm text-gray-600">Presença/ausência não afeta satisfação (desperdício).</p>
                     </div>
         
                     <div class="bg-orange-50 p-5 rounded-xl border border-orange-200 shadow-sm mt-2 md:col-start-3">
-                        <h4 class="font-bold text-orange-800 text-lg mb-1">Reversos</h4>
-                        <p class="text-xs md:text-sm text-orange-700">A sua presença causa irritação e insatisfação em vez de agradar o aluno.</p>
+                        <h4 class="font-bold text-orange-800 text-lg mb-1">Reversos (Reverse)</h4>
+                        <p class="text-xs md:text-sm text-orange-700">Sua presença causa insatisfação ao invés de agradar.</p>
                     </div>
                 </div>
             </div>
 
-            <!-- Slide 8: Dinâmica da Qualidade (NOVO) -->
-            <div class="slide flex flex-col justify-center h-full" data-title="2. Fundamentação: A Dinâmica da Qualidade">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center h-full">
-                    <div class="bg-white p-8 rounded-2xl shadow-lg border border-slate-200 flex flex-col justify-center">
-                        <h3 class="text-2xl font-bold text-slate-800 mb-4 flex items-center">
-                            <i data-lucide="refresh-cw" class="w-6 h-6 text-blue-600 mr-2"></i> O Ciclo de Vida
-                        </h3>
-                        <p class="text-slate-600 text-sm mb-8 leading-relaxed">
-                            Os requisitos de qualidade <strong>não são estáticos</strong>. Devido à constante adaptação do mercado e da concorrência, eles decaem e transformam-se ao longo do tempo.
-                        </p>
-                        
-                        <div class="flex flex-col space-y-3 relative mb-6">
-                            <div class="absolute left-[15px] top-[20px] bottom-[20px] w-0.5 bg-slate-200 z-0"></div>
-                            
-                            <div class="flex items-center z-10 relative">
-                                <div class="w-8 h-8 rounded-full bg-green-100 border-2 border-green-500 flex items-center justify-center shrink-0"><i data-lucide="star" class="w-4 h-4 text-green-600"></i></div>
-                                <div class="ml-4 bg-slate-50 p-2 rounded w-full border border-slate-100"><span class="font-bold text-green-700 text-sm">Atrativo</span> <span class="text-xs text-slate-500">(Inovação)</span></div>
-                            </div>
-                            <div class="flex items-center z-10 relative">
-                                <div class="w-8 h-8 rounded-full bg-blue-100 border-2 border-blue-500 flex items-center justify-center shrink-0"><i data-lucide="trending-down" class="w-4 h-4 text-blue-600"></i></div>
-                                <div class="ml-4 bg-slate-50 p-2 rounded w-full border border-slate-100"><span class="font-bold text-blue-700 text-sm">Unidimensional</span> <span class="text-xs text-slate-500">(Cópia)</span></div>
-                            </div>
-                            <div class="flex items-center z-10 relative">
-                                <div class="w-8 h-8 rounded-full bg-red-100 border-2 border-red-500 flex items-center justify-center shrink-0"><i data-lucide="anchor" class="w-4 h-4 text-red-600"></i></div>
-                                <div class="ml-4 bg-slate-50 p-2 rounded w-full border border-slate-100"><span class="font-bold text-red-700 text-sm">Obrigatório</span> <span class="text-xs text-slate-500">(Padrão)</span></div>
-                            </div>
-                        </div>
-                        
-                        <div class="text-[11px] font-semibold text-slate-400 mt-auto uppercase tracking-wider text-center">Ref: Matzler & Hinterhuber (1998)</div>
-                    </div>
-
-                    <div class="bg-slate-800 text-white p-8 rounded-2xl shadow-lg relative overflow-hidden flex flex-col justify-center h-full">
-                        <i data-lucide="bar-chart-2" class="absolute -bottom-6 -right-6 w-40 h-40 opacity-10 text-emerald-400"></i>
-                        <h3 class="text-2xl font-bold mb-6 text-emerald-400 flex items-center">
-                            <i data-lucide="briefcase" class="w-6 h-6 mr-3"></i> Gestão Estratégica
-                        </h3>
-                        <p class="text-slate-300 text-base mb-8 leading-relaxed z-10">
-                            A aplicação contemporânea do Modelo Kano em empresas de serviços permite extrair <strong>indicadores críticos</strong> para o negócio. 
-                            <br/><br/>
-                            Ao classificar serviços na perspetiva empírica do corredor, os gestores ganham uma ferramenta analítica fiável para evitar desperdícios e justificar investimentos de capital.
-                        </p>
-                        <div class="mt-auto z-10 border-t border-slate-700 pt-4">
-                            <span class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Revisão suportada por: Mikulić & Prebežac (2011)</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Slide 9: Metodologia 1 -->
             <div class="slide flex flex-col justify-center h-full" data-title="3. Procedimentos Metodológicos">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                     <div class="space-y-6">
-                        <div class="bg-white p-6 rounded-2xl border-l-4 border-blue-600 shadow-sm">
+                        <div class="bg-white p-5 rounded-2xl border-l-4 border-blue-600 shadow-sm">
                             <h4 class="text-sm font-bold text-blue-600 uppercase tracking-wider mb-1">Natureza da Pesquisa</h4>
-                            <p class="text-xl font-bold text-slate-800">Aplicada, Descritiva e Quantitativa</p>
-                            <p class="text-slate-600 mt-2">Delineada através de levantamento de dados (<i>survey</i>).</p>
+                            <p class="text-xl font-bold text-slate-800">Aplicada e Quantitativa</p>
+                            <p class="text-slate-600 text-sm mt-1">Levantamento (<i>survey</i>) de corte transversal, orientado pelo raciocínio dedutivo.</p>
                         </div>
             
-                        <div class="bg-white p-6 rounded-2xl border-l-4 border-indigo-600 shadow-sm">
+                        <div class="bg-white p-5 rounded-2xl border-l-4 border-indigo-600 shadow-sm">
                             <h4 class="text-sm font-bold text-indigo-600 uppercase tracking-wider mb-1">Público-Alvo</h4>
-                            <p class="text-xl font-bold text-slate-800 flex items-center"><i data-lucide="users" class="w-6 h-6 mr-2"></i> Atletas Amadores</p>
+                            <p class="text-lg font-bold text-slate-800 flex items-center"><i data-lucide="map-pin" class="w-5 h-5 mr-2 text-indigo-500"></i> Região do Seridó (RN)</p>
                             <ul class="text-slate-600 mt-2 list-disc ml-5 space-y-1 text-sm">
-                                <li>Maiores de 18 anos.</li>
-                                <li>Ativos em assessorias há pelo menos 3 meses.</li>
+                                <li>Atletas amadores ativos (> 18 anos).</li>
+                                <li>Vínculo formal com assessoria há pelo menos 3 meses.</li>
+                                <li><i>Exclusão:</i> Corredores independentes.</li>
                             </ul>
                         </div>
                     </div>
@@ -389,55 +330,111 @@
                     <div class="bg-slate-800 text-white p-8 rounded-3xl flex flex-col justify-center relative overflow-hidden">
                         <i data-lucide="users" class="absolute -bottom-10 -right-10 w-64 h-64 opacity-20"></i>
                         <h3 class="text-2xl font-bold mb-4 z-10">Amostragem</h3>
-                        <ul class="space-y-4 z-10 text-lg text-slate-300">
-                            <li class="flex items-center"><i data-lucide="chevron-right" class="text-blue-400 mr-2 shrink-0"></i> Não probabilística (conveniência).</li>
-                            <li class="flex items-center"><i data-lucide="chevron-right" class="text-blue-400 mr-2 shrink-0"></i> Técnica "Bola de Neve" (redes sociais).</li>
+                        <ul class="space-y-4 z-10 text-base md:text-lg text-slate-300">
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="text-blue-400 mr-2 shrink-0 mt-1"></i> Não probabilística (conveniência).</li>
+                            <li class="flex items-start"><i data-lucide="chevron-right" class="text-blue-400 mr-2 shrink-0 mt-1"></i> Técnica "Bola de Neve" via WhatsApp e redes sociais.</li>
                             <li class="flex items-center mt-6 pt-4 border-t border-slate-700">
                                 <i data-lucide="target" class="text-emerald-400 w-8 h-8 mr-3 shrink-0"></i> 
-                                <span class="text-white font-bold text-xl">Meta: 150 a 200 respostas válidas</span>
+                                <span class="text-white font-bold text-lg md:text-xl">Meta: 150 a 200 respostas</span>
                             </li>
+                            <p class="text-xs text-slate-400 mt-2 italic">*Volume adequado para estabilização da moda estatística.</p>
                         </ul>
                     </div>
                 </div>
             </div>
 
-            <!-- Slide 8: Metodologia 2 -->
-            <div class="slide flex flex-col justify-center h-full" data-title="3. Coleta e Análise de Dados">
-                <div class="flex flex-col md:flex-row gap-6 mb-8">
-                    <div class="flex-1 bg-white p-6 border border-slate-200 rounded-xl shadow-sm">
-                        <h3 class="text-lg font-bold text-slate-800 mb-4 border-b pb-2">Questionário (Google Forms)</h3>
-                        <ul class="space-y-3 text-slate-600 text-sm">
-                            <li><strong>1. Perfil:</strong> Sociodemográfico e esportivo.</li>
-                            <li><strong>2. Mapeamento:</strong> 10 a 15 atributos (tendas, água).</li>
-                            <li><strong>3. Kano:</strong> 2 perguntas para cada atributo.</li>
-                        </ul>
-                    </div>
-        
-                    <div class="flex-1 bg-blue-50 p-6 border border-blue-200 rounded-xl shadow-sm">
-                        <h3 class="text-lg font-bold text-blue-900 mb-4 border-b border-blue-200 pb-2">Lógica de Kano</h3>
-                        <div class="space-y-3">
-                            <p class="text-sm bg-white p-3 rounded shadow-sm"><strong>Funcional:</strong> "Como se sentiria se oferecesse?"</p>
-                            <p class="text-sm bg-white p-3 rounded shadow-sm"><strong>Disfuncional:</strong> "Como se sentiria se NÃO oferecesse?"</p>
+            <div class="slide flex flex-col justify-center h-full" data-title="3. Metodologia: Instrumento de Coleta">
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm mb-6">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2 border-b pb-2 flex items-center">
+                        <i data-lucide="file-text" class="w-5 h-5 text-blue-600 mr-2"></i> Estrutura do Questionário (Google Forms)
+                    </h3>
+                    <div class="flex space-x-4 mt-4">
+                        <div class="flex-1 bg-slate-50 p-3 rounded border border-slate-100">
+                            <span class="font-bold text-blue-700 block">1. Perfil</span>
+                            <span class="text-xs text-slate-600">Sociodemográfico, gênero, volume de treinos.</span>
+                        </div>
+                        <div class="flex-1 bg-slate-50 p-3 rounded border border-slate-100">
+                            <span class="font-bold text-indigo-700 block">2. Mapeamento</span>
+                            <span class="text-xs text-slate-600">Seleção de 10-15 serviços reais.</span>
+                        </div>
+                        <div class="flex-1 bg-slate-50 p-3 rounded border border-slate-100">
+                            <span class="font-bold text-emerald-700 block">3. Lógica Kano</span>
+                            <span class="text-xs text-slate-600">Eixos Funcional e Disfuncional.</span>
                         </div>
                     </div>
                 </div>
-      
-                <div class="bg-slate-50 p-6 rounded-xl border border-slate-200">
-                    <h3 class="text-lg font-bold text-slate-800 mb-3 flex items-center">
-                        <i data-lucide="bar-chart-2" class="w-5 h-5 mr-2 text-indigo-600"></i> Análise de Dados
-                    </h3>
-                    <p class="text-slate-600 text-sm md:text-base">
-                        O cruzamento gerará a classificação na <strong>Matriz de Kano</strong>. Depois, serão calculados:<br/>
-                        <span class="inline-block mt-3 font-semibold text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full text-sm mr-2">Coeficiente de Satisfação (CS)</span>
-                        <span class="inline-block mt-3 font-semibold text-rose-700 bg-rose-100 px-3 py-1 rounded-full text-sm">Coeficiente de Insatisfação (CI)</span>
-                    </p>
+
+                <div class="bg-slate-800 p-1 rounded-xl shadow-lg">
+                    <div class="bg-white rounded-lg overflow-hidden">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-slate-100 text-slate-800 text-xs md:text-sm">
+                                    <th class="p-3 border-b-2 border-slate-300 w-1/3">Serviço (Exemplo)</th>
+                                    <th class="p-3 border-b-2 border-slate-300 border-l border-slate-200">Pergunta Funcional (Presente)</th>
+                                    <th class="p-3 border-b-2 border-slate-300 border-l border-slate-200">Pergunta Disfuncional (Ausente)</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-xs md:text-sm text-slate-600">
+                                <tr class="border-b border-slate-100 hover:bg-slate-50">
+                                    <td class="p-3 font-medium">1. Tenda de Apoio</td>
+                                    <td class="p-3 border-l border-slate-200 text-blue-800">Como você se sentiria se a assessoria <strong class="bg-blue-100 px-1">disponibilizasse</strong> tenda exclusiva?</td>
+                                    <td class="p-3 border-l border-slate-200 text-red-800">Como você se sentiria se a assessoria <strong class="bg-red-100 px-1">NÃO disponibilizasse</strong> tenda?</td>
+                                </tr>
+                                <tr class="border-b border-slate-100 hover:bg-slate-50">
+                                    <td class="p-3 font-medium">2. Suporte Virtual</td>
+                                    <td class="p-3 border-l border-slate-200 text-blue-800">Como você se sentiria se o treinador <strong class="bg-blue-100 px-1">respondesse</strong> dúvidas no dia?</td>
+                                    <td class="p-3 border-l border-slate-200 text-red-800">Como você se sentiria se o treinador <strong class="bg-red-100 px-1">NÃO respondesse</strong> no dia?</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="bg-slate-100 p-2 text-center text-xs font-medium text-slate-700 border-t border-slate-200">
+                            *Escala Likert obrigatória: (1) Gosto; (2) É esperado; (3) Sou neutro; (4) Consigo conviver; (5) Não gosto.
+                        </div>
+                    </div>
                 </div>
             </div>
 
-            <!-- Slide 9: Resultados Esperados -->
+            <div class="slide flex flex-col justify-center h-full" data-title="3. Metodologia: Tratamento de Dados">
+                <h3 class="text-2xl font-bold text-slate-800 mb-6 flex items-center justify-center">
+                    <i data-lucide="calculator" class="w-6 h-6 mr-2 text-indigo-600"></i> Modelagem e Equações (CS e CI)
+                </h3>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+                    <div class="bg-white p-6 border border-slate-200 rounded-xl shadow-sm">
+                        <h4 class="font-bold text-slate-800 mb-3 border-b pb-2 text-sm">Fluxo de Análise (Excel)</h4>
+                        <ol class="list-decimal ml-4 text-sm text-slate-600 space-y-2">
+                            <li>Tabulação e uso de funções lógicas nativas.</li>
+                            <li>Cruzamento de respostas na Matriz Kano.</li>
+                            <li>Enquadramento final pela maior frequência absoluta <strong>(Moda)</strong>.</li>
+                        </ol>
+                    </div>
+
+                    <div class="bg-blue-50 p-6 border border-blue-200 rounded-xl shadow-sm">
+                        <h4 class="font-bold text-blue-900 mb-3 border-b border-blue-200 pb-2 text-sm">Refinamento Qualitativo</h4>
+                        <p class="text-sm text-slate-700 mb-4">Para evitar distorções estatísticas provocadas por empates na moda, calculam-se os coeficientes:</p>
+                        
+                        <div class="space-y-3">
+                            <div class="bg-white p-3 rounded shadow-sm border border-emerald-200">
+                                <span class="text-xs font-bold text-emerald-700 uppercase block mb-1">Coeficiente de Satisfação (CS)</span>
+                                <code class="text-sm font-mono text-slate-800">(A + O) / (A + O + M + I)</code>
+                            </div>
+                            <div class="bg-white p-3 rounded shadow-sm border border-rose-200">
+                                <span class="text-xs font-bold text-rose-700 uppercase block mb-1">Coeficiente de Insatisfação (CI)</span>
+                                <code class="text-sm font-mono text-slate-800">[(O + M) / (A + O + M + I)] * (-1)</code>
+                            </div>
+                        </div>
+                        <p class="text-[10px] text-slate-500 mt-3 text-center">A=Atrativo; O=Unidimensional; M=Obrigatório; I=Neutro</p>
+                    </div>
+                </div>
+
+                <div class="mt-6 text-center text-sm font-medium text-slate-600">
+                    O resultado gerará um <strong>Gráfico de Dispersão (CS x CI)</strong> mapeando a relevância de cada serviço.
+                </div>
+            </div>
+
             <div class="slide flex flex-col justify-center h-full" data-title="4. Resultados Esperados">
                 <p class="text-xl text-center text-slate-700 mb-10 max-w-4xl mx-auto font-medium">
-                    Diagnóstico baseado em dados reais, permitindo que gestores de assessorias <strong>parem de "adivinhar"</strong> o que o aluno deseja.
+                    Diagnóstico baseado em dados da região do Seridó, permitindo que gestores <strong>parem de "adivinhar"</strong> o que o aluno deseja.
                 </p>
       
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -454,7 +451,7 @@
                             <i data-lucide="bar-chart-2" class="w-8 h-8"></i>
                         </div>
                         <h3 class="text-xl font-bold text-slate-800 mb-2">Otimização de Custos</h3>
-                        <p class="text-slate-600 text-sm">Cortar investimentos em atributos <em>Neutros</em>, focando recursos onde há retorno real.</p>
+                        <p class="text-slate-600 text-sm">Cortar investimentos em atributos <em>Neutros</em>, focando recursos onde há retorno real (CS e CI).</p>
                     </div>
         
                     <div class="bg-white flex flex-col items-center text-center p-8 rounded-2xl border border-slate-100 shadow-lg transition-transform hover:-translate-y-1">
@@ -462,53 +459,75 @@
                             <i data-lucide="award" class="w-8 h-8"></i>
                         </div>
                         <h3 class="text-xl font-bold text-slate-800 mb-2">Guia Gerencial</h3>
-                        <p class="text-slate-600 text-sm">Diretrizes de retenção para Profissionais de Educação Física empreendedores.</p>
+                        <p class="text-slate-600 text-sm">Diretrizes de retenção para Profissionais de Educação Física da região.</p>
                     </div>
                 </div>
             </div>
 
-            <!-- Slide 10: Cronograma (NOVO) -->
             <div class="slide flex flex-col justify-center h-full" data-title="5. Cronograma">
                 <div class="flex items-center mb-6 justify-center">
                     <i data-lucide="calendar-clock" class="w-6 h-6 text-blue-600 mr-2"></i>
-                    <h3 class="text-2xl font-bold text-slate-800 text-center">Cronograma de Execução</h3>
+                    <h3 class="text-2xl font-bold text-slate-800 text-center">Cronograma de Execução (Semestre 2026.1)</h3>
                 </div>
                 
-                <div class="grid grid-cols-2 md:grid-cols-3 gap-4 w-full max-w-4xl mx-auto">
-                    <!-- Mês 1 -->
-                    <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 border-t-4 border-t-blue-500 hover:shadow-md transition-shadow">
-                        <h4 class="font-bold text-blue-800 mb-2">Mês 1</h4>
-                        <p class="text-xs text-slate-600">Definição final do escopo do tema, validação dos objetivos e início do levantamento bibliográfico nas bases de dados.</p>
-                    </div>
-                    <!-- Mês 2 -->
-                    <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 border-t-4 border-t-blue-500 hover:shadow-md transition-shadow">
-                        <h4 class="font-bold text-blue-800 mb-2">Mês 2</h4>
-                        <p class="text-xs text-slate-600">Redação da fundamentação teórica (Qualidade e Modelo Kano) e elaboração da primeira versão do questionário.</p>
-                    </div>
-                    <!-- Mês 3 -->
-                    <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 border-t-4 border-t-blue-500 hover:shadow-md transition-shadow">
-                        <h4 class="font-bold text-blue-800 mb-2">Mês 3</h4>
-                        <p class="text-xs text-slate-600">Realização de pré-teste do questionário estruturado com um pequeno grupo de corredores e ajustes finos no instrumento.</p>
-                    </div>
-                    <!-- Mês 4 -->
-                    <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 border-t-4 border-t-blue-500 hover:shadow-md transition-shadow">
-                        <h4 class="font-bold text-blue-800 mb-2">Mês 4</h4>
-                        <p class="text-xs text-slate-600">Disparo do link de pesquisa, monitoramento rigoroso do retorno das respostas e encerramento da coleta de dados.</p>
-                    </div>
-                    <!-- Mês 5 -->
-                    <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 border-t-4 border-t-blue-500 hover:shadow-md transition-shadow">
-                        <h4 class="font-bold text-blue-800 mb-2">Mês 5</h4>
-                        <p class="text-xs text-slate-600">Processamento na Matriz de Kano, cálculo dos coeficientes (CS e CI), interpretação e elaboração da discussão dos achados.</p>
-                    </div>
-                    <!-- Mês 6 -->
-                    <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 border-t-4 border-t-blue-500 hover:shadow-md transition-shadow">
-                        <h4 class="font-bold text-blue-800 mb-2">Mês 6</h4>
-                        <p class="text-xs text-slate-600">Redação final, adequação às normas da ABNT, entrega formal do TCC e preparação para a defesa na banca.</p>
-                    </div>
+                <div class="w-full max-w-5xl mx-auto bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-800 text-white text-xs md:text-sm">
+                                <th class="p-3 border-b border-slate-700 w-2/5">Atividades</th>
+                                <th class="p-3 border-b border-slate-700 text-center font-medium">Agosto<br/>2026</th>
+                                <th class="p-3 border-b border-slate-700 text-center font-medium">Setembro<br/>2026</th>
+                                <th class="p-3 border-b border-slate-700 text-center font-medium">Outubro<br/>2026</th>
+                                <th class="p-3 border-b border-slate-700 text-center font-medium">Novembro<br/>2026</th>
+                                <th class="p-3 border-b border-slate-700 text-center font-medium">Dezembro<br/>2026</th>
+                                <th class="p-3 border-b border-slate-700 text-center font-medium">Janeiro<br/>2026</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-xs md:text-sm text-slate-700">
+                            <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+                                <td class="p-3 font-medium border-r border-slate-100">1. Definição do escopo e levantamento bibliográfico</td>
+                                <td class="p-3 text-center bg-blue-50 text-blue-700 font-bold border-r border-slate-100">X</td>
+                                <td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td></td>
+                            </tr>
+                            <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+                                <td class="p-3 font-medium border-r border-slate-100">2. Fundamentação teórica e elaboração do questionário</td>
+                                <td class="border-r border-slate-100"></td>
+                                <td class="p-3 text-center bg-blue-50 text-blue-700 font-bold border-r border-slate-100">X</td>
+                                <td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td></td>
+                            </tr>
+                            <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+                                <td class="p-3 font-medium border-r border-slate-100">3. Pré-teste do questionário e ajustes</td>
+                                <td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td>
+                                <td class="p-3 text-center bg-blue-50 text-blue-700 font-bold border-r border-slate-100">X</td>
+                                <td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td></td>
+                            </tr>
+                            <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+                                <td class="p-3 font-medium border-r border-slate-100">4. Coleta de dados</td>
+                                <td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td>
+                                <td class="p-3 text-center bg-blue-50 text-blue-700 font-bold border-r border-slate-100">X</td>
+                                <td class="border-r border-slate-100"></td><td></td>
+                            </tr>
+                            <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+                                <td class="p-3 font-medium border-r border-slate-100">5. Tratamento dos dados e discussão</td>
+                                <td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td>
+                                <td class="p-3 text-center bg-blue-50 text-blue-700 font-bold border-r border-slate-100">X</td>
+                                <td></td>
+                            </tr>
+                            <tr class="border-b border-slate-100 hover:bg-slate-50 transition-colors">
+                                <td class="p-3 font-medium border-r border-slate-100">6. Elaboração das considerações finais, revisão e formatação</td>
+                                <td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td>
+                                <td class="p-3 text-center bg-blue-50 text-blue-700 font-bold">X</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="p-3 font-medium border-r border-slate-100">7. Entrega do trabalho e defesa</td>
+                                <td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td><td class="border-r border-slate-100"></td>
+                                <td class="p-3 text-center bg-blue-50 text-blue-700 font-bold">X</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
             </div>
 
-            <!-- Slide 11: Referências (NOVO) -->
             <div class="slide flex flex-col justify-center h-full" data-title="6. Referências Principais">
                 <div class="flex items-center mb-6">
                     <i data-lucide="book-open" class="w-6 h-6 text-indigo-600 mr-3"></i>
@@ -520,7 +539,10 @@
                             <strong>ALBUQUERQUE, D. B. et al.</strong> Corrida de rua: uma análise qualitativa dos aspectos que motivam sua prática. <em>Revista Brasileira de Ciência e Movimento</em>, 2018.
                         </div>
                         <div class="bg-slate-50 p-3 rounded border border-slate-100">
-                            <strong>BENETTI, M. et al.</strong> Assessorias esportivas e prática de corrida de rua: avaliação do cenário na cidade de São Paulo. <em>Revista Brasileira de Educação Física e Esporte</em>, 2018.
+                            <strong>BARROS FILHO, M. A. et al.</strong> Motivos para a prática da corrida de rua e sua influência na satisfação com a vida. <em>Educación Física y Ciencia</em>, 2022.
+                        </div>
+                        <div class="bg-slate-50 p-3 rounded border border-slate-100">
+                            <strong>BENETTI, M. et al.</strong> Assessorias esportivas e prática de corrida de rua: avaliação do cenário na cidade de São Paulo. <em>Revista Brasileira de Ed. Física</em>, 2018.
                         </div>
                         <div class="bg-slate-50 p-3 rounded border border-slate-100">
                             <strong>GRÖNROOS, C.</strong> A Service Quality Model and its Marketing Implications. <em>European Journal of Marketing</em>, 1984.
@@ -532,19 +554,21 @@
                             <strong>KOTLER, P.; KELLER, K. L.</strong> Administração de Marketing. 14. ed. São Paulo: Pearson Education do Brasil, 2012.
                         </div>
                         <div class="bg-slate-50 p-3 rounded border border-slate-100">
-                            <strong>MURRAY, D.; HOWAT, G.</strong> The relationships among service quality, value, satisfaction, and future intentions of customers... <em>Sport Management Review</em>, 2002.
+                            <strong>MATZLER, K. & HINTERHUBER, H.</strong> How to make product development projects more successful... Kano's model. <em>Technovation</em>, 1998.
+                        </div>
+                        <div class="bg-slate-50 p-3 rounded border border-slate-100">
+                            <strong>MIKULIĆ, J.; PREBEŽAC, D.</strong> A critical review of techniques for classifying quality attributes in the Kano model. <em>Managing Service Quality</em>, 2011.
+                        </div>
+                        <div class="bg-slate-50 p-3 rounded border border-slate-100">
+                            <strong>MURRAY, D.; HOWAT, G.</strong> The relationships among service quality, value, satisfaction, and future intentions... <em>Sport Mngmt Review</em>, 2002.
                         </div>
                         <div class="bg-slate-50 p-3 rounded border border-slate-100">
                             <strong>PARASURAMAN, A. et al.</strong> A conceptual model of service quality and its implications for future research. <em>Journal of Marketing</em>, 1985.
-                        </div>
-                        <div class="bg-slate-50 p-3 rounded border border-slate-100">
-                            <strong>PUCCINELLI, P. J. et al.</strong> Reduced level of physical activity during COVID-19 pandemic is associated with depression... <em>BMC Public Health</em>, 2021.
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Slide 12: Encerramento -->
             <div class="slide flex flex-col items-center justify-center h-full text-center space-y-6" data-title="Obrigado">
                 <div class="w-24 h-24 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mb-4">
                     <i data-lucide="trending-up" class="w-12 h-12"></i>
@@ -556,7 +580,7 @@
                 
                 <div class="mt-12 bg-white px-8 py-4 rounded-full border border-slate-200 shadow-sm">
                     <p class="text-lg font-bold text-slate-800">Ericy Nelson da Silva</p>
-                    <p class="text-sm text-slate-500">Projeto de TCC - Eng. de Produção | UFRN</p>
+                    <p class="text-sm text-slate-500">Projeto de TCC - Eng. de Produção | FELCS/UFRN</p>
                 </div>
             </div>
 
